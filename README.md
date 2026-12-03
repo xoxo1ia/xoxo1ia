@@ -5,7 +5,7 @@
 
 <p align="center">
  <sup><sub> 
-helen / maddox ︵‿ 15 yrs. old ︵‿ infp
+stan / maddox ︵‿ 15 yrs. old ︵‿ infp
   🚪
 
 
