@@ -1,6 +1,7 @@
 <p align="center">
  
-<img width="550" height="20" alt="checkers" src="https://github.com/user-attachments/assets/d36cba12-2c60-496a-bff0-975cd248074e" />
+
+
 
 
 <p align="center">
@@ -11,39 +12,48 @@ knox  ︵‿ minor ︵
 
 </sub></sup>
    . <p align="center">
-   ![Github Views](https://views.igorkowalczyk.dev/api/badge/xoxo1ia?label=friendlyfaces&labelColor=000&color=FFFFFF)
+   ![Github Views](https://views.igorkowalczyk.dev/api/badge/xoxo1ia?label=friendlyfaces&labelColor=0047AB&color=C41E3A)
  
 
  <div align="center">  
 
- <img width="100" height="100" alt="knockknockknock" src="https://github.com/user-attachments/assets/356b2fea-9c29-42d2-ac31-b73857586e85" />
+ <img width="100" height="100" alt="Screenshot 2026-12-04 at 11 16 39 PM" src="https://github.com/user-attachments/assets/40f26345-4f8f-4385-8028-fe3cb24185d9" />
+
 
 
 
 
 
 <p align="center">
-  <sup><sub> "I'm closer than you think."
+  <sup><sub> "Oh my god, they killed Kenny!"
 </sub></sup>
 
-<img width="1280" height="720" alt="knockckcckckck" src="https://github.com/user-attachments/assets/9b59d2b0-21f9-46db-b4c7-c2a64a1a2a50" />
+<p align="center">
+
+
+
 
 <p align="center">
-<img width="150" height="20" alt="z14" src="https://github.com/user-attachments/assets/cccd456d-134f-4599-a66f-3eda9995bee5" /> <img width="150" height="20" alt="z28" src="https://github.com/user-attachments/assets/889a8100-b2e8-48ea-aaba-3fdebc10f882" />
+
+
+
+
+
 
 
 
  </sub></sup>
  <div align="center"> 
   
-   [ata](https://xoxo1ia.atabook.org/) 🥖 [carrd](https://knoxstyle.carrd.co/)  🪓  [tiktok](https://www.tiktok.com/@lia.nammr)  🚪 
+   [ata](https://xoxo1ia.atabook.org/) 🍺 [carrd](https://knoxstyle.carrd.co/)  🧤  [tiktok](https://www.tiktok.com/@lia.nammr)  🎸 
   [colormytree](https://colormytree.me/2026/01KBKJ05FVA3QZ7VHSQ2P7JHYV)
 
 
 
  
 <p align="center">
-<img width="550" height="20" alt="checkers" src="https://github.com/user-attachments/assets/d36cba12-2c60-496a-bff0-975cd248074e" />
+
+
 
 
  
