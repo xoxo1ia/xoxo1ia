@@ -5,13 +5,13 @@
 
 <p align="center">
  <sup><sub> 
-knox / maddox ︵‿ 15 yrs. old ︵‿ infp
-  🚪
+knox  ︵‿ minor ︵
+  🧣
 
 
 </sub></sup>
    . <p align="center">
-   ![Github Views](https://views.igorkowalczyk.dev/api/badge/xoxo1ia?label=...&labelColor=000&color=FFFFFF)
+   ![Github Views](https://views.igorkowalczyk.dev/api/badge/xoxo1ia?label=friendlyfaces&labelColor=000&color=FFFFFF)
  
 
  <div align="center">  
