@@ -36,7 +36,7 @@ knox / maddox ︵‿ 15 yrs. old ︵‿ infp
  </sub></sup>
  <div align="center"> 
   
-   [ata](https://xoxo1ia.atabook.org/) 🥖 [carrd](https://knockknxck.carrd.co/)  🪓  [tiktok](https://www.tiktok.com/@lia.nammr)  🚪 
+   [ata](https://xoxo1ia.atabook.org/) 🥖 [carrd](https://knoxstyle.carrd.co/)  🪓  [tiktok](https://www.tiktok.com/@lia.nammr)  🚪 
   [colormytree](https://colormytree.me/2026/01KBKJ05FVA3QZ7VHSQ2P7JHYV)
 
 
