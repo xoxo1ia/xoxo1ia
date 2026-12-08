@@ -45,7 +45,7 @@ knox  ︵‿ minor ︵
  </sub></sup>
  <div align="center"> 
   
-   [carrd](https://knoxstyle.carrd.co/)  🧤  [tiktok](https://www.tiktok.com/@lia.nammr)  🎸 
+   [carrd](https://knoxstyle.carrd.co/)  🧤  [tiktok](https://www.tiktok.com/@blxxdycanvas)  🎸 
   [colormytree](https://colormytree.me/2026/01KBKJ05FVA3QZ7VHSQ2P7JHYV)
 
 
